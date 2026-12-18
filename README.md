@@ -77,6 +77,7 @@ I lead (🌟) and/or contribute to (👯) the following open-source projects and
 
 * LaTeX
   * 👯[Texlish](https://github.com/edemaine/texlish): Better LaTeX that compiles to LaTeX
+  * 👯[leanquote](https://github.com/slef/leanquote) quotes Lean declarations by name in LaTeX documents
   * 🌟Templates: [My usual starting point](https://github.com/edemaine/latex-paper-template) and [with GitHub Action to build to PDF](https://github.com/edemaine/latex-paper-auto-build)
   * 👯[KaTeX](https://github.com/KaTeX/KaTeX) renders LaTeX to HTML [maintainer]
   * 🌟[tex2svg-webworker](https://github.com/edemaine/tex2svg-webworker) renders LaTeX to SVG in a Web Worker (used by Cocreate)
